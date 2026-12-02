@@ -74,6 +74,8 @@ Settings can be changed over UART with Hi-Link's PC tool (baud rate 256000), or 
 LD2410C adapter with a C3 Mini and a 0.96" OLED showing presence detection. 
  ![LD2410C adapter with a C3 Mini and a 0.96" OLED showing presence detection.](./LD2410C%20C3%20Mini%20OLED%20Display.png)
 
+ [Get the OLED example code ](https://github.com/Chumba4209/LD2410C/blob/main/src/main.cpp)
+
 # Applications 
 
 - Smart lighting and occupancy-based automation
